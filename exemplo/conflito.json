@@ -1,0 +1,9 @@
+{
+  "issue": "Loud music after 22:00 on weekends",
+  "category": "noise",
+  "severity": 3,
+  "attempts": 1,
+  "evidence_items": 4,
+  "relationship": 4,
+  "safety_risk": false
+}
